@@ -1,0 +1,44 @@
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator - ======================================================================
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator - GaitDatasetGenerator initializing …
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator -   dataset_root  : /home/sahilmishra/Data/test_dataset
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator -   output_dir    : /home/sahilmishra/Data/sripmodel/datasets/features
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator -   splits        : Train
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator -   window_size   : 30 frames
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator -   window_stride : 1 frames
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator -   yolo_model    : yolov8n.pt
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator -   yolo_conf     : 0.40
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator -   num_workers   : 1
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator -   resume        : False
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator - ======================================================================
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator - Found 1 activity director(ies), ~1 total videos.
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator - ── Train / Abuse ──────────────────────────
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator - Processing  Train         Abuse             Abuse001_x264.mp4
+[2026-06-30 20:49:41] [INFO ] gait.dataset_generator - Loading pipeline components (single-process mode) …
+[2026-06-30 20:49:53] [INFO ] gait.dataset_generator - Pipeline ready.
+[2026-06-30 21:00:54] [INFO ] gait.dataset_generator - Exported 1413 rows → /home/sahilmishra/Data/sripmodel/datasets/features/train_features.csv
+[2026-06-30 21:00:54] [WARNING] gait.dataset_generator - No rows to write for test_features.csv – skipping.
+[2026-06-30 21:00:54] [INFO ] gait.dataset_generator - Statistics → /home/sahilmishra/Data/sripmodel/datasets/features/feature_statistics.json
+[2026-06-30 21:00:54] [INFO ] gait.dataset_generator - Split export 1202 rows → /home/sahilmishra/Data/sripmodel/datasets/features/train_features.csv
+[2026-06-30 21:00:54] [INFO ] gait.dataset_generator - Split export 211 rows → /home/sahilmishra/Data/sripmodel/datasets/features/val_features.csv
+[2026-06-30 21:00:54] [INFO ] gait.dataset_generator - ======================================================================
+  GAIT DATASET GENERATOR — FINAL SUMMARY
+======================================================================
+  Videos processed   :        1
+  Videos failed      :        0
+  Videos skipped     :        0
+  Frames processed   :    2,729
+  Tracks processed   :       16
+  Feature vectors    :    1,413
+  Processing time    :    672.5s (11.2 min)
+======================================================================
+  Samples per split:
+    Train                   1,413
+  Samples per activity:
+    Abuse                   1,413
+======================================================================
+  Train CSV : /home/sahilmishra/Data/sripmodel/datasets/features/train_features.csv
+  Test CSV  : /home/sahilmishra/Data/sripmodel/datasets/features/test_features.csv
+  Stats     : /home/sahilmishra/Data/sripmodel/datasets/features/feature_statistics.json
+  Log       : /home/sahilmishra/Data/sripmodel/datasets/features/processing_log.txt
+======================================================================
+[2026-06-30 21:00:54] [INFO ] gait.dataset_generator - GaitDatasetGenerator cleanup complete.
